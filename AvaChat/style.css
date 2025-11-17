@@ -1,0 +1,13 @@
+body { font-family: Arial; margin:0; background:#f1f1f1; }
+.chat-container { max-width:600px; margin:40px auto; background:#fff; border-radius:10px; display:flex; flex-direction:column; height:80vh; box-shadow:0 0 10px rgba(0,0,0,0.2);}
+.chat-header { display:flex; justify-content:space-between; align-items:center; padding:10px; background:#0077cc; color:#fff; border-top-left-radius:10px; border-top-right-radius:10px; }
+.chat-box { flex:1; padding:10px; overflow-y:auto;}
+.chat-message { margin-bottom:10px;}
+.chat-message.user { text-align:right; font-weight:bold;}
+.chat-message.ava { text-align:left;}
+#chat-form { display:flex; padding:10px;}
+#chat-form input { flex:1; padding:10px; border-radius:5px; border:1px solid #ccc;}
+#chat-form button { padding:10px 20px; margin-left:10px; border:none; background:#0077cc; color:#fff; border-radius:5px; cursor:pointer;}
+body.dark-mode { background:#121212; color:#eee; }
+body.dark-mode .chat-container { background:#1e1e1e;}
+body.dark-mode .chat-header { background:#333;}
